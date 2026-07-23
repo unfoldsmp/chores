@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Chore Rewards</title>
+
+<style>
+body{
+font-family:Arial;
+background:#f2f2f2;
+text-align:center;
+}
+
+h1{
+background:#333;
+color:white;
+padding:20px;
+}
+
+.card{
+background:white;
+margin:15px auto;
+padding:15px;
+width:300px;
+border-radius:10px;
+box-shadow:0 0 5px gray;
+}
+
+button{
+background:green;
+color:white;
+border:none;
+padding:10px;
+border-radius:5px;
+cursor:pointer;
+}
+
+input{
+width:90%;
+padding:8px;
+}
+
+img{
+width:250px;
+margin:10px;
+border-radius:10px;
+}
+
+</style>
+</head>
+
+
+<body>
+
+<h1>💰 Chore Rewards</h1>
+
+
+<h2>🧹 Chores</h2>
+
+
+<div class="card">
+<h3>Washing Up</h3>
+<p>Reward: £5</p>
+<input placeholder="Proof image link">
+<br><br>
+<button onclick="redeem('Washing Up')">Redeem</button>
+</div>
+
+
+<div class="card">
+<h3>Cleaning My Room</h3>
+<p>Reward: £15</p>
+<input placeholder="Proof image link">
+<br><br>
+<button onclick="redeem('Cleaning My Room')">Redeem</button>
+</div>
+
+
+<div class="card">
+<h3>Cleaning Under The Bed</h3>
+<p>Reward: £25</p>
+<input placeholder="Proof image link">
+<br><br>
+<button onclick="redeem('Cleaning Under The Bed')">Redeem</button>
+</div>
+
+
+<div class="card">
+<h3>Cleaning The Bathroom</h3>
+<p>Reward: £20</p>
+<input placeholder="Proof image link">
+<br><br>
+<button onclick="redeem('Cleaning The Bathroom')">Redeem</button>
+</div>
+
+
+<div class="card">
+<h3>Feed Cat + Clean Litter For A Week</h3>
+<p>Reward: £20</p>
+<input placeholder="Proof image link">
+<br><br>
+<button onclick="redeem('Cat Care')">Redeem</button>
+</div>
+
+
+
+<h2>🏃 Activities</h2>
+
+
+<div class="card">
+<h3>Treadmill (1 Hour)</h3>
+<p>Reward: £5</p>
+<input placeholder="Proof image link">
+<br><br>
+<button onclick="redeem('Treadmill')">Redeem</button>
+</div>
+
+
+<div class="card">
+<h3>Outside Walk</h3>
+<p>Reward: £3</p>
+<input placeholder="Proof image link">
+<br><br>
+<button onclick="redeem('Outside Walk')">Redeem</button>
+</div>
+
+
+<div class="card">
+<h3>5k+ Steps Around Lake</h3>
+<p>Reward: £5</p>
+<input placeholder="Proof image link">
+<br><br>
+<button onclick="redeem('5k Steps Lake')">Redeem</button>
+</div>
+
+
+<div class="card">
+<h3>Lifting Weights (5 Days)</h3>
+<p>Reward: £25</p>
+<input placeholder="Proof image link">
+<br><br>
+<button onclick="redeem('Weight Training')">Redeem</button>
+</div>
+
+
+
+<h2>📸 Proof Gallery</h2>
+
+<div id="gallery">
+<p>No proofs yet</p>
+</div>
+
+
+
+<script>
+
+function redeem(activity){
+
+let image=prompt("Paste your proof image link here:");
+
+if(image){
+
+let gallery=document.getElementById("gallery");
+
+gallery.innerHTML +=
+"<div class='card'><h3>"+activity+"</h3><img src='"+image+"'></div>";
+
+alert("Proof added!");
+
+}
+
+}
+
+</script>
+
+
+</body>
+</html>
